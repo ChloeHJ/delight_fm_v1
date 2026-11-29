@@ -1,0 +1,40 @@
+disease,location,lineage,cell_type,n_cells,n_donors,mean_residual_log2_pcw,median_residual_log2_pcw
+CD,Terminal_Ileum,epithelium_ileum,Ileal BEST4 OTOP2,231,13,-4.385871120791987,-4.684630303546083
+CD,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAhi CHGBhi,382,14,-4.469771525788667,-4.55849149380701
+CD,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAlo CHGBlo,347,14,-4.969450352718994,-5.040092018776848
+CD,Terminal_Ileum,epithelium_ileum,Ileal LGR5pos stem,2856,14,-4.5675675941943545,-4.752616939258757
+CD,Terminal_Ileum,epithelium_ileum,Ileal RPShi enterocyte,2363,14,-4.479625168362277,-4.930864720507753
+CD,Terminal_Ileum,epithelium_ileum,Ileal TA,3839,14,-4.118264668134255,-4.383539297916302
+CD,Terminal_Ileum,epithelium_ileum,Ileal enterocyte,17939,14,-4.711957882279033,-4.826991944476259
+CD,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos LCN2pos,1430,14,-4.8907485975302585,-5.054272303989798
+CD,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos MUC6pos PGCpos,119,14,-4.9866089488719405,-5.065093615390667
+CD,Terminal_Ileum,epithelium_ileum,Ileal enterocyte PLCG2hi,2411,14,-3.962987603371522,-4.033610548238032
+CD,Terminal_Ileum,epithelium_ileum,Ileal goblet,827,14,-4.430352851088008,-4.701509385272157
+CD,Terminal_Ileum,epithelium_ileum,Ileal paneth,418,14,-5.424496301898415,-5.693386949883681
+CD,Terminal_Ileum,epithelium_ileum,Ileal tuft,433,13,-3.7898693398416485,-3.940499692126405
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal BEST4 OTOP2,49,3,-5.674242155554963,-5.865970510662782
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAhi CHGBhi,30,3,-5.986796463630948,-5.930636066616762
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAlo CHGBlo,57,3,-6.2157493381186395,-6.365732367194083
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal LGR5pos stem,500,3,-5.717057763233324,-5.914147037686098
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal RPShi enterocyte,481,3,-5.678413918463883,-5.764134104407217
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal TA,345,3,-5.583748732204565,-5.759409125006583
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal enterocyte,4242,3,-5.891515093267022,-5.8933519284177045
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos LCN2pos,224,3,-5.961648400192847,-6.07898654383539
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos MUC6pos PGCpos,11,2,-6.428473019898757,-6.55590190333246
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal enterocyte PLCG2hi,509,3,-5.04695506497054,-5.0093571497563385
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal goblet,60,3,-6.0309532761113696,-6.009146589459169
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal paneth,19,3,-6.783103100271846,-7.136198218024161
+Healthy,Terminal_Ileum,epithelium_ileum,Ileal tuft,44,3,-5.20420714561859,-5.376835043585684
+UC,Terminal_Ileum,epithelium_ileum,Ileal BEST4 OTOP2,81,3,-4.615502910921599,-4.971078123311274
+UC,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAhi CHGBhi,94,3,-4.771143019318753,-4.8184606257468
+UC,Terminal_Ileum,epithelium_ileum,Ileal EEC CHGAlo CHGBlo,87,3,-5.373114542009327,-5.35871736440952
+UC,Terminal_Ileum,epithelium_ileum,Ileal LGR5pos stem,744,3,-5.088100966659152,-5.21501028199682
+UC,Terminal_Ileum,epithelium_ileum,Ileal RPShi enterocyte,541,3,-4.7993776511871085,-5.453088964680903
+UC,Terminal_Ileum,epithelium_ileum,Ileal TA,788,3,-4.48469361258465,-4.7724471728002165
+UC,Terminal_Ileum,epithelium_ileum,Ileal enterocyte,6001,3,-4.995146921016455,-5.086782005959465
+UC,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos LCN2pos,293,3,-4.862267823807207,-5.121835735970452
+UC,Terminal_Ileum,epithelium_ileum,Ileal enterocyte DUOX2pos MUC6pos PGCpos,9,3,-4.859953272272793,-5.086593832234614
+UC,Terminal_Ileum,epithelium_ileum,Ileal enterocyte PLCG2hi,655,3,-4.164061359124349,-4.21054413669677
+UC,Terminal_Ileum,epithelium_ileum,Ileal goblet,98,3,-4.8068626978297635,-5.128553267912958
+UC,Terminal_Ileum,epithelium_ileum,Ileal paneth,119,3,-6.312564555261121,-6.777256888487889
+UC,Terminal_Ileum,epithelium_ileum,Ileal tuft,106,3,-4.079977686750322,-4.333370174626582

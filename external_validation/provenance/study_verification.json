@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-11-29",
+  "publication_doi": "10.1038/s41590-024-01994-8",
+  "publication_url": "https://www.nature.com/articles/s41590-024-01994-8",
+  "upstream_dataset_concept_doi": "10.5281/zenodo.13768607",
+  "corrected_version_url": "https://zenodo.org/records/14007626",
+  "corrected_version": "v3, 2024-10-30",
+  "license": "CC-BY-4.0",
+  "upstream_pooled_filename": "TAURUS_raw_counts_annotated_final.h5ad",
+  "upstream_md5": "c1bd13b92cacb164a401c6c4a4e7912c",
+  "local_md5": "d73628c6d75419cc36fcae7a4e6bf1a5",
+  "byte_identical_to_corrected_upstream": false,
+  "attribution_basis": [
+    "User-provided citation",
+    "987743 cells",
+    "41 donors",
+    "216 samples",
+    "Matching epithelial and stromal cell counts",
+    "Matching disease/treatment/site annotation structure"
+  ],
+  "limitation": "Local export history unavailable; corrected metadata status not established. Local ages 17-77; historical pediatric filename is not a cohort description.",
+  "original_local_filename": "Calli_pediatric_IBD.h5ad",
+  "release_filename": "TAURUS_IBD.h5ad",
+  "release_change": "Filename only; H5AD contents and SHA-256 unchanged."
+}

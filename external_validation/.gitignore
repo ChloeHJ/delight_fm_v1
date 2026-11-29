@@ -1,0 +1,7 @@
+data/
+models/
+training_data/
+results*/
+logs/
+config/local.json
+config/runtime.json

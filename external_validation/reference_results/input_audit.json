@@ -1,0 +1,32 @@
+{
+  "actual_pcw_range": [
+    924.0,
+    4044.0
+  ],
+  "disease_counts": {
+    "CD": 445182,
+    "Healthy": 56693,
+    "UC": 485868
+  },
+  "expression": {
+    "kind": "counts",
+    "source": "X",
+    "target_sum": 10000
+  },
+  "input": {
+    "file": "TAURUS_IBD.h5ad",
+    "bytes": 12704443147,
+    "sha256": "27e5784694949cc27182d9d933835efc98c35e35874d51e02f6b48efbb61e1eb"
+  },
+  "lineage_counts": {
+    "epithelium_colon": 305862,
+    "epithelium_ileum": 49782,
+    "immune": 457237,
+    "stromal": 174862
+  },
+  "missing_actual_age": 0,
+  "n_cells": 987743,
+  "n_donors": 41,
+  "n_genes": 33075,
+  "n_samples": 216
+}

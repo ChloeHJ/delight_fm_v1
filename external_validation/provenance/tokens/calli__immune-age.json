@@ -1,0 +1,29 @@
+{
+  "excluded_cells": 0,
+  "gene_coverage": {
+    "input_genes": 33075,
+    "matched_features": 16061,
+    "reference_features": 16062
+  },
+  "ranking": {
+    "historical_cpu_sort": "AVX512 NumPy dispatch",
+    "input": "natural log1p library-normalized RNA expression; Seurat RNA data layer",
+    "max_length": 2048,
+    "padding_side": "right",
+    "positive_expression_only": true,
+    "ranking": "descending clipped z score; historical numpy quicksort[::-1] in reference feature order",
+    "ranking_backend": "numpy_cpu_dispatch",
+    "scaling": "(expression - reference mean) / max(reference sd, 1e-4)",
+    "special_tokens_added": false,
+    "value_clip": 5.0
+  },
+  "resource_hashes": {
+    "gene_statistics.csv": "229e508075ce14cfce8dd2ae1caa82ada2c5d061f7e37e0761c1abb2fa0ededb",
+    "preprocessor_config.json": "e346dbb60a4fc93c498953f3e664a364efa390fdbc291da0a21a057611f8263e"
+  },
+  "task": {
+    "dataset": "calli",
+    "lineage": "immune",
+    "model": "immune-age"
+  }
+}

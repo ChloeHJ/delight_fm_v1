@@ -1,0 +1,102 @@
+{
+  "output": "results",
+  "models": {
+    "delight-fm": "models/delight-fm",
+    "epi-ileum-age": "models/epi-ileum-age",
+    "epi-colon-age": "models/epi-colon-age",
+    "stromal-age": "models/stromal-age",
+    "immune-age": "models/immune-age",
+    "delight-fm-age": "models/delight-fm-age"
+  },
+  "datasets": {
+    "calli": {
+      "columns": {
+        "donor_id": "Patient",
+        "sample_id": "sample_id",
+        "disease": "Disease",
+        "location": "Site",
+        "cell_type": "final_analysis",
+        "lineage": "bucket"
+      },
+      "expression": {
+        "source": "X",
+        "kind": "counts",
+        "target_sum": 10000
+      },
+      "age": {
+        "column": "Age",
+        "unit": "years",
+        "description": "Age in years, matching reference notebook"
+      },
+      "group_map": {
+        "Healthy": "healthy",
+        "CD": "disease",
+        "UC": "disease"
+      },
+      "control_labels": [
+        "Healthy"
+      ],
+      "retain_columns": [
+        "Patient",
+        "Disease",
+        "Site",
+        "Age",
+        "Treatment",
+        "Inflammation",
+        "Remission_status",
+        "bucket",
+        "major",
+        "minor",
+        "sub_bucket",
+        "cellbarcode"
+      ],
+      "path": "data/TAURUS_IBD.h5ad",
+      "value_maps": {
+        "lineage": {
+          "B_cell": "immune",
+          "CD4_cytotoxic_lo_T_cell": "immune",
+          "CD8_cytotoxic_hi_T_cell_NK": "immune",
+          "ILC": "immune",
+          "Myeloid": "immune",
+          "Plasma_cell": "immune",
+          "Stroma": "stromal",
+          "Epithelium_ileum": "epithelium_ileum",
+          "Epithelium_non_ileal": "epithelium_colon"
+        }
+      },
+      "export_lineage_objects": [
+        "epithelium_ileum",
+        "epithelium_colon",
+        "stromal",
+        "immune"
+      ]
+    }
+  },
+  "tasks": {
+    "calli__delight-fm-age": {
+      "dataset": "calli",
+      "model": "delight-fm-age",
+      "resources": "delight-fm"
+    },
+    "calli_ileum__epi-ileum-age": {
+      "dataset": "calli",
+      "model": "epi-ileum-age",
+      "lineage": "epithelium_ileum"
+    },
+    "calli_colon__epi-colon-age": {
+      "dataset": "calli",
+      "model": "epi-colon-age",
+      "lineage": "epithelium_colon"
+    },
+    "calli__stromal-age": {
+      "dataset": "calli",
+      "model": "stromal-age",
+      "lineage": "stromal"
+    },
+    "calli__immune-age": {
+      "dataset": "calli",
+      "model": "immune-age",
+      "lineage": "immune"
+    }
+  }
+}

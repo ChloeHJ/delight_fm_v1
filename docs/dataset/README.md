@@ -77,3 +77,54 @@ Fill the empty BibTeX fields below with the final citation details. Add the asso
 ## Code and data
 
 Full training and analysis scripts, fixed donor assignments and regulatory references: [GitHub: ChloeHJ/delight_fm_v1](https://github.com/ChloeHJ/delight_fm_v1). Published dataset: [chloehlee/delight_fm_v1-data](https://huggingface.co/datasets/chloehlee/delight_fm_v1-data).
+
+## External validation: TAURUS IBD
+
+The external-validation package is organized locally under `external-taurus/`, alongside
+these DELIGHT-FM training/reproducibility inputs. It has its own card, summary and
+checksum manifest, and is staged for a separate Hugging Face dataset repository:
+[chloehlee/delight-fm-external-taurus](https://huggingface.co/datasets/chloehlee/delight-fm-external-taurus).
+The existing 137-file training-input manifest and download commands above exclude this
+additional external dataset; they retain their existing content and size.
+
+**`TAURUS_IBD.h5ad`** contains **987,743 cells × 33,075 genes**, from **41 donors and
+216 samples**. It represents the TAURUS longitudinal gut-biopsy atlas of anti-TNF
+(adalimumab) treatment in inflammatory bowel disease, including Crohn's disease (CD),
+ulcerative colitis (UC) and healthy controls. Recorded ages span **17–77 years**.
+The local filename was previously `Calli_pediatric_IBD.h5ad`; the publication filename
+was changed to reflect the study, with identical H5AD contents.
+
+| Disease group | Cells |
+|---|---:|
+| Healthy | 56,693 |
+| Crohn's disease (CD) | 445,182 |
+| Ulcerative colitis (UC) | 485,868 |
+
+The input includes ileal epithelium (49,782 cells), non-ileal epithelium (305,862), stroma
+(174,862) and immune cells (457,237). The external workflow uses raw counts from `X`,
+normalizes each cell to 10,000 and applies log1p before checkpoint-specific frozen
+reference tokenization. The supplied H5AD and its original metadata are retained;
+preparation adds no further cell QC filters. It is used for external prediction and
+evaluation, without fitting the age models on these cells.
+
+Use the [five-model GitHub notebook](https://github.com/ChloeHJ/delight_fm_v1/blob/main/external_validation/notebooks/01_calli_external_validation.ipynb)
+for merged and lineage-specific age predictions, or the
+[DELIGHT-FM Age TAURUS notebook](https://huggingface.co/chloehlee/delight-fm-age/blob/main/notebooks/01_taurus_external_validation.ipynb)
+for the saved merged age model alone. The external dataset is approximately **11.83 GiB**
+and can be downloaded independently with the GitHub external-validation helper:
+
+```bash
+cd external_validation
+python scripts/fetch_assets.py dataset --revision FULL_EXTERNAL_DATASET_COMMIT_SHA
+```
+
+**Source:** Thomas, T., Friedrich, M., Rich-Griffin, C. et al. *A longitudinal single-cell
+atlas of anti-tumour necrosis factor treatment in inflammatory bowel disease*.
+Nature Immunology 25, 2152–2165 (2024).
+[Publication](https://doi.org/10.1038/s41590-024-01994-8).
+The [corrected upstream Zenodo v3 release](https://zenodo.org/records/14007626) is
+**CC BY 4.0**; retain attribution to its creators. Those terms apply to TAURUS and do
+not establish a common license for the other training-input sources.
+The local H5AD MD5 differs from the upstream pooled file; byte identity and metadata
+correction status have not been established. This release preserves the exact local
+validation input. See the external dataset card and its `study_verification.json`.

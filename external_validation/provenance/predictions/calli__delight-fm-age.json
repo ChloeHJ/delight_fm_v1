@@ -1,0 +1,29 @@
+{
+  "batch_size": 16,
+  "code": {
+    "__init__.py": "c982fb85e373ad86e4e408bc33155b96576d66a1ef285ae0d476396f24a6eb70",
+    "__main__.py": "6dc2b1f5099b226347c80c6793e2e15a335ce2e709ce2064c7a681654d127220",
+    "common.py": "29f09210f254264154f444cdc7ca2c50d7a58881221c075e7eb47fd531d87e98",
+    "data.py": "bdb23080e3742893fb2bd02368d3ea623a9a2e7454093b0be083d77b342ee059",
+    "evaluate.py": "6a70e2739a3995eba98a9d57f0578ec67bf71499585f118e309846abaedbf3e6",
+    "models.py": "def5dff8253329a48d9e06e5447ff68d7a90f0526d2211be3477cb99d7465ca5",
+    "pipeline.py": "5c51538a15be38dcdf59f6199df1670601a3d14a19f1817029032160ef735ca7",
+    "runner.py": "f99a4994e72ee4c34dd134824a0cbfaf1beab2984d56cfc9640f49bd84ff364b",
+    "tokenize.py": "f5c11581a526be66d49ec8471580def64a0e3aa21bbd528726c6c9347be782b9"
+  },
+  "model_directory": "models/delight-fm-age",
+  "model_files": {
+    "config.json": "472077933556e354e37e311d61da57ef7b78ff5e991168cea4caf2f400339aaf",
+    "geneformer_mamba_model.py": "afe9ffb495866bd75d9e0dc2f3219c9e980f2502df44116131c2a235f2b0f5bc",
+    "model.safetensors": "0088899e759938319da54273d4b111afb100231b8ab77df98f230681374a370a",
+    "resources/gene_statistics.csv": "be318ade975a5616ef41380239bf351d29030b2035b0d941be23e12d0bcc5451",
+    "resources/preprocessor_config.json": "9565996585c4891a893368fd44738d342a73067d04f167cda0c905277a0f3c06"
+  },
+  "newly_fitted_merged": true,
+  "precision": "float32; autocast/TF32 off",
+  "task": {
+    "dataset": "calli",
+    "model": "delight-fm-age",
+    "resources": "delight-fm"
+  }
+}

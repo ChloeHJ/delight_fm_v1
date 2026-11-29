@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repo_id": "chloehlee/delight-fm-external-taurus",
+  "revision": null,
+  "files": {
+    "TAURUS_IBD.h5ad": {
+      "bytes": 12704443147,
+      "sha256": "27e5784694949cc27182d9d933835efc98c35e35874d51e02f6b48efbb61e1eb"
+    }
+  }
+}

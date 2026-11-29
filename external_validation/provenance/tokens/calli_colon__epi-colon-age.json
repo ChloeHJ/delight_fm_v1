@@ -1,0 +1,29 @@
+{
+  "excluded_cells": 0,
+  "gene_coverage": {
+    "input_genes": 33075,
+    "matched_features": 16061,
+    "reference_features": 16062
+  },
+  "ranking": {
+    "historical_cpu_sort": "scalar NumPy comparator",
+    "input": "natural log1p library-normalized RNA expression; Seurat RNA data layer",
+    "max_length": 2048,
+    "padding_side": "right",
+    "positive_expression_only": true,
+    "ranking": "descending clipped z score; historical numpy quicksort[::-1] in reference feature order",
+    "ranking_backend": "scalar_quicksort",
+    "scaling": "(expression - reference mean) / max(reference sd, 1e-4)",
+    "special_tokens_added": false,
+    "value_clip": 5.0
+  },
+  "resource_hashes": {
+    "gene_statistics.csv": "4c114e5d1cc3c4c0fa35e641e5b8189d7cd9ec53a5148f49fef2b32680438816",
+    "preprocessor_config.json": "9565996585c4891a893368fd44738d342a73067d04f167cda0c905277a0f3c06"
+  },
+  "task": {
+    "dataset": "calli",
+    "lineage": "epithelium_colon",
+    "model": "epi-colon-age"
+  }
+}

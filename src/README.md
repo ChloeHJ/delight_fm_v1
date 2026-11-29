@@ -33,6 +33,6 @@ Run the numerical, notebook-helper and portability tests in the reporting enviro
 ```bash
 for test_file in test_final_workflow.py test_notebook_workflows.py test_portability.py; do
   env -u PYTHONPATH PYTHONNOUSERSITE=1 "$REPORT_PYTHON_BIN" -m unittest discover \
-    -s src/tests -p "$test_file" -v || break
+    -s src/tests -p "$test_file" -v || exit 1
 done
 ```

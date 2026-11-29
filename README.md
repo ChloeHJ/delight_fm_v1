@@ -11,7 +11,9 @@ Code: [ChloeHJ/delight_fm_v1](https://github.com/ChloeHJ/delight_fm_v1). Models:
 - `src/`: training, evaluation, perturbation, clustering and plotting code; environment requirements and tests.
 - `runs/`: frozen configuration, train/test donor assignments, small regulatory reference tables and launchers.
 - `docs/dataset/`: dataset card and portable SHA-256 manifest.
-- `tools/dataset.py`: download, verification and explicit upload helper.
+- `tools/dataset.py`: download, verification and explicit upload helper for training inputs.
+- `external_validation/`: TAURUS H5AD processing, saved-model inference, evaluation,
+  one five-model notebook and compact completed results.
 
 Large expression datasets and model weights are distributed on Hugging Face. This Git repository contains the workflow code, configuration and small reference resources; install the input dataset separately before running training and analysis.
 
@@ -186,6 +188,10 @@ Five foundation models are available: [merged](https://huggingface.co/chloehlee/
 
 For developmental-age prediction and age perturbations, use the corresponding saved age models: [ileum age](https://huggingface.co/chloehlee/delight-fm-epi-ileum-age), [colon age](https://huggingface.co/chloehlee/delight-fm-epi-colon-age), [immune age](https://huggingface.co/chloehlee/delight-fm-immune-age) and [stromal age](https://huggingface.co/chloehlee/delight-fm-stromal-age). These `-age` repositories contain fitted age heads, their fine-tuned backbones and usage notebooks. Pin model commit revisions as well as the dataset revision to reproduce an analysis; each repository has its own commit SHA.
 
+The additional merged [DELIGHT-FM Age](https://huggingface.co/chloehlee/delight-fm-age)
+package is staged for publication with a standalone external TAURUS tutorial. It uses
+a fitted regression head and the original merged training partition.
+
 See [model task support and notebook guide](docs/MODEL_TASKS.md) for saved-head inference, task-specific fine-tuning, lineage age prediction, SCENIC+ age perturbations and merged CollecTRI cell-type perturbations.
 
 ## Citation
@@ -195,3 +201,31 @@ Postnatal Reprogramming Shapes Human Intestinal Epithelial Immune Competency
 Chloe Hyun-Jung Lee, David Fawkner-Corbett, Zoe Christoforidou, Ana Sousa Gerós, Verena Lentsch, Lucy Sheikh, Esther Bridges, Marta Jagielowicz, Lei Deng, Xiao Qin, Huei-Wen Chuang, Vy Wien Lai, Sophie Craddock, Aurore Mazurier, Paulina Siejka-Zielinska, Paula Gomez Castro, Anna Aulicino, Colleen McGregor, Tarun Gupta, Nicole Cianci, Rhea Kujawa, Paola Vargas Gutierrez, Carol Cheng, Maria Greco, Darren Fowler, Simon James Alexander Buczacki, Grace Rimmer, Rachel Harwood, Nigel Hall, Paul Johnson, Hashem Koohy, Alison Simmons, Agne Antanaviciute
 
 bioRxiv 2026.05.05.722861; doi: https://doi.org/10.64898/2026.05.05.722861
+
+## External dataset example
+
+The [TAURUS IBD external-validation workflow](external_validation/README.md) includes
+one notebook applying merged DELIGHT-FM and four lineage age models, reusable processing
+and inference scripts, and saved evaluation summaries. The H5AD is distributed separately
+on Hugging Face; see the workflow guide for downloads.
+
+The external dataset is staged as `chloehlee/delight-fm-external-taurus`, with one
+`TAURUS_IBD.h5ad` (987,743 cells, 33,075 genes, 41 donors, 216 samples). The merged
+age checkpoint is staged as `chloehlee/delight-fm-age`, alongside the four existing
+lineage age models. Its own TAURUS tutorial uses only the merged regressor; the
+GitHub notebook uses all five. These new repositories require publication before
+their remote download examples work. See the [dataset description](docs/dataset/README.md)
+for the study citation, CC BY 4.0 attribution and input provenance.
+
+## Developer checks
+
+Tests are kept beside the workflows they verify: `src/tests/` covers the core
+training/analysis code, and `external_validation/tests/` covers H5AD preparation,
+tokenization, prediction orchestration and evaluation. There is no separate root
+`tests/` suite. See the [core test commands](src/README.md#developer-checks) and
+[external-validation checks](external_validation/VALIDATION.md).
+
+The latest local audit passed all 18 core and 13 external-validation tests. The two
+external tests that compare released tokenizers and run the tiny integration workflow
+require downloaded model resources (`DELIGHT_MODEL_DIR`); both ran in this audit.
+These CPU checks do not replace complete GPU inference or model fitting.

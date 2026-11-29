@@ -1,0 +1,23 @@
+# Python 3.10. Match the published model environment; install CUDA torch first.
+# Existing workspace environment: ../../../venv_mamba/bin/python (unset PYTHONPATH).
+torch==2.2.2
+transformers==4.36.2
+accelerate==0.28.0
+huggingface-hub>=0.24,<1
+safetensors>=0.4,<0.5
+datasets==4.8.5
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.4.2
+anndata==0.10.9
+pyarrow>=15
+matplotlib==3.8.4
+# Install after torch, using --no-build-isolation and CUDA 11.8:
+# mamba-ssm==2.2.2
+# causal-conv1d==1.4.0
+
+# Notebook interface (install alongside the model environment):
+jupyterlab>=4,<5
+ipykernel>=6,<7
+nbformat>=5,<6

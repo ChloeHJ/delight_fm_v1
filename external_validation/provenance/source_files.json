@@ -1,0 +1,11 @@
+{
+  "delight_external/__init__.py": "c982fb85e373ad86e4e408bc33155b96576d66a1ef285ae0d476396f24a6eb70",
+  "delight_external/__main__.py": "6dc2b1f5099b226347c80c6793e2e15a335ce2e709ce2064c7a681654d127220",
+  "delight_external/common.py": "29f09210f254264154f444cdc7ca2c50d7a58881221c075e7eb47fd531d87e98",
+  "delight_external/data.py": "bdb23080e3742893fb2bd02368d3ea623a9a2e7454093b0be083d77b342ee059",
+  "delight_external/evaluate.py": "6a70e2739a3995eba98a9d57f0578ec67bf71499585f118e309846abaedbf3e6",
+  "delight_external/models.py": "def5dff8253329a48d9e06e5447ff68d7a90f0526d2211be3477cb99d7465ca5",
+  "delight_external/pipeline.py": "5c51538a15be38dcdf59f6199df1670601a3d14a19f1817029032160ef735ca7",
+  "delight_external/runner.py": "f99a4994e72ee4c34dd134824a0cbfaf1beab2984d56cfc9640f49bd84ff364b",
+  "delight_external/tokenize.py": "f5c11581a526be66d49ec8471580def64a0e3aa21bbd528726c6c9347be782b9"
+}

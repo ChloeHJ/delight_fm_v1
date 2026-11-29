@@ -1,0 +1,40 @@
+{
+  "output": "results_my_cohort",
+  "models": {
+    "epi-ileum-age": "models/epi-ileum-age"
+  },
+  "datasets": {
+    "my_cohort": {
+      "path": "my_cohort.h5ad",
+      "columns": {
+        "donor_id": "patient",
+        "sample_id": "sample",
+        "disease": "diagnosis",
+        "location": "tissue",
+        "cell_type": "cell_type"
+      },
+      "expression": {
+        "source": "X",
+        "kind": "counts",
+        "target_sum": 10000
+      },
+      "age": {
+        "column": "age_years",
+        "unit": "years"
+      },
+      "group_map": {
+        "Healthy": "healthy",
+        "Disease": "disease"
+      },
+      "control_labels": [
+        "Healthy"
+      ]
+    }
+  },
+  "tasks": {
+    "my_cohort__epi-ileum-age": {
+      "dataset": "my_cohort",
+      "model": "epi-ileum-age"
+    }
+  }
+}

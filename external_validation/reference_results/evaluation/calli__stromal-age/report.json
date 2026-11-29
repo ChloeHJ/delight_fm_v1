@@ -1,0 +1,18 @@
+{
+  "bootstrap_replicates": 2000,
+  "missing_actual_age_cells": 0,
+  "mixed_age_sample_units": 0,
+  "n_biological_donors": 41,
+  "n_cells": 174862,
+  "n_sample_disease_location_units": 216,
+  "notes": [
+    "Residual = predicted minus actual; positive means older predicted age.",
+    "Cell metrics are descriptive. CIs resample biological donors, jointly across disease groups.",
+    "Sample unit = donor ID + sample ID + disease + location.",
+    "Donor predictions average sample-unit mean log2 predictions with equal sample weights.",
+    "Converted donor PCW = 2**mean_log2_prediction; mean_cell_pred_pcw is separately reported.",
+    "Age adjustment uses residual ~ disease + actual log2(PCW), with donor-clustered SE.",
+    "Donor bootstrap and paired tests describe association; tissue composition and age overlap matter."
+  ],
+  "task": "calli__stromal-age"
+}

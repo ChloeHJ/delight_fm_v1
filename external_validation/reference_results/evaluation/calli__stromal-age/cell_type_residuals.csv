@@ -1,0 +1,264 @@
+disease,location,lineage,cell_type,n_cells,n_donors,mean_residual_log2_pcw,median_residual_log2_pcw
+CD,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,824,13,-2.5908130820949355,-2.489915973450681
+CD,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,1395,13,-1.3127635861365834,-0.9110939250027617
+CD,Ascending_Colon,stromal,Arterial endothelium,2707,13,-3.1157753020874623,-3.3042475204937176
+CD,Ascending_Colon,stromal,C3hi CCL19pos fibroblast,116,12,-3.4795393776221935,-3.6925906162731366
+CD,Ascending_Colon,stromal,C3hi RSPO3pos fibroblast,337,13,-2.326135444776927,-2.019422791541908
+CD,Ascending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,950,13,-2.9150379118554963,-2.8264459951176244
+CD,Ascending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,25,12,-4.071929666790316,-4.786637924241276
+CD,Ascending_Colon,stromal,Cycling stroma,82,12,-3.6717180622462147,-4.2766584522035505
+CD,Ascending_Colon,stromal,Glia,1520,13,-2.0164789987877,-1.4663756072754461
+CD,Ascending_Colon,stromal,Lymphatic endothelium,27,8,-2.964643472380461,-3.113748588610026
+CD,Ascending_Colon,stromal,Myofibroblast,167,10,-3.27878929616855,-3.6315394428747982
+CD,Ascending_Colon,stromal,NOTCH3hi MYH11pos pericyte,269,13,-3.7724868842426416,-4.172852180527897
+CD,Ascending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,103,13,-4.8661424948040635,-5.181694648789616
+CD,Ascending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,121,13,-4.459092358057108,-4.932104973956239
+CD,Ascending_Colon,stromal,NOTCH3hi TNClo pericyte,725,13,-4.190048632360098,-4.795166590549359
+CD,Ascending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,443,13,-2.6312826182967917,-2.444624160293289
+CD,Ascending_Colon,stromal,SOX6pos POSTNpos fibroblast,1606,13,-2.245001634936021,-1.9853322684998114
+CD,Ascending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,54,7,-5.107087038250191,-5.6485959511272625
+CD,Ascending_Colon,stromal,Venous endothelium,904,13,-4.16010022223117,-4.566226718291503
+CD,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,1790,12,-2.583418270969758,-2.4403294484735136
+CD,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,3044,13,-1.3430665436606524,-1.0145209449171224
+CD,Descending_Colon,stromal,Arterial endothelium,3295,13,-3.4718483921266183,-3.7207695776684204
+CD,Descending_Colon,stromal,C3hi CCL19pos fibroblast,130,11,-3.006086419885983,-2.748979428150067
+CD,Descending_Colon,stromal,C3hi RSPO3pos fibroblast,666,13,-2.1194086849790357,-1.7393039510925368
+CD,Descending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,1514,13,-2.9385056089581174,-2.9351188955757337
+CD,Descending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,48,12,-3.7347370133756637,-4.669019536888904
+CD,Descending_Colon,stromal,Cycling stroma,125,12,-4.289401766158329,-5.091320655869694
+CD,Descending_Colon,stromal,Glia,2240,13,-2.3618434853511037,-2.0194683049766837
+CD,Descending_Colon,stromal,Lymphatic endothelium,31,8,-4.826669507781649,-4.920438461945764
+CD,Descending_Colon,stromal,Myofibroblast,405,13,-3.0244921935284967,-3.1094335990871382
+CD,Descending_Colon,stromal,NOTCH3hi MYH11pos pericyte,239,10,-4.086715103629131,-4.750484130906315
+CD,Descending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,176,12,-5.009653198970282,-5.40553345494196
+CD,Descending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,224,13,-4.6989291662984245,-5.216841484651736
+CD,Descending_Colon,stromal,NOTCH3hi TNClo pericyte,995,13,-4.36955535236633,-4.99865450673029
+CD,Descending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,776,12,-2.6264562624032113,-2.4129304069149313
+CD,Descending_Colon,stromal,SOX6pos POSTNpos fibroblast,2706,13,-2.5902171236254143,-2.516857883859485
+CD,Descending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,97,9,-5.044563268497797,-5.497690818833561
+CD,Descending_Colon,stromal,Venous endothelium,1300,13,-4.291148022379052,-4.663682558872113
+CD,Rectum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,1814,10,-1.578160743128811,-1.1626323825624372
+CD,Rectum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,4492,10,-0.7898813763383652,-0.5571177184815008
+CD,Rectum,stromal,Arterial endothelium,2105,10,-2.783723684672068,-2.8053618458289
+CD,Rectum,stromal,C3hi CCL19pos fibroblast,278,9,-2.1276687015627678,-1.9185874715902127
+CD,Rectum,stromal,C3hi RSPO3pos fibroblast,2173,10,-0.8213878833330114,-0.5007936701809843
+CD,Rectum,stromal,CD74hi HLADRB1hi arterial pericyte,1521,10,-1.8397321908300617,-1.556897738315472
+CD,Rectum,stromal,CD74hi HLADRB1hi venous pericyte,37,9,-2.842398318115771,-4.069927991910191
+CD,Rectum,stromal,Cycling stroma,94,10,-1.8879556762574414,-1.3024997254261672
+CD,Rectum,stromal,Glia,1251,10,-1.5204574558589776,-0.7071353416912274
+CD,Rectum,stromal,Lymphatic endothelium,36,5,-3.8416661111042156,-4.655793584039488
+CD,Rectum,stromal,Myofibroblast,581,10,-2.0151143809908416,-1.602564952897282
+CD,Rectum,stromal,NOTCH3hi MYH11pos pericyte,357,10,-3.27078262231059,-3.646979068282791
+CD,Rectum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,53,8,-3.6161796909389343,-3.8912559536475033
+CD,Rectum,stromal,NOTCH3hi TNCint CCL19pos pericyte,174,10,-3.671971541096949,-4.146156324517471
+CD,Rectum,stromal,NOTCH3hi TNClo pericyte,523,10,-3.160336267592653,-3.5621444206707196
+CD,Rectum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,462,8,-1.7857629811070705,-1.541412871286573
+CD,Rectum,stromal,SOX6pos POSTNpos fibroblast,1986,10,-1.5417633087908615,-1.1810845512020407
+CD,Rectum,stromal,THY1pos FAPpos PDPNpos fibroblast,45,7,-2.359626277586627,-2.012537388964784
+CD,Rectum,stromal,Venous endothelium,1146,10,-3.8673609523924433,-4.276556071949186
+CD,Sigmoid,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,59,1,0.606847479088651,0.9366487475854068
+CD,Sigmoid,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,137,1,0.5887962425488927,0.946834942958942
+CD,Sigmoid,stromal,Arterial endothelium,158,1,-1.3242658437088939,-1.4735060719031186
+CD,Sigmoid,stromal,C3hi CCL19pos fibroblast,12,1,-1.3696506209550392,-1.1886797932165951
+CD,Sigmoid,stromal,C3hi RSPO3pos fibroblast,61,1,0.5208060503167802,1.0358575793725162
+CD,Sigmoid,stromal,CD74hi HLADRB1hi arterial pericyte,93,1,-1.0122334784356524,-0.7377687481421322
+CD,Sigmoid,stromal,CD74hi HLADRB1hi venous pericyte,2,1,0.2651528331261783,0.2651528331261783
+CD,Sigmoid,stromal,Cycling stroma,11,1,-0.5319609755924163,0.37476386751948887
+CD,Sigmoid,stromal,Glia,59,1,-0.3344443623213232,0.48985519137202793
+CD,Sigmoid,stromal,Lymphatic endothelium,1,1,1.7960456820946842,1.7960456820946842
+CD,Sigmoid,stromal,Myofibroblast,17,1,-0.8738218054200361,-0.26007995877445644
+CD,Sigmoid,stromal,NOTCH3hi MYH11pos pericyte,9,1,-0.6462206231929949,0.5673097583275943
+CD,Sigmoid,stromal,NOTCH3hi TNCint CCL19pos pericyte,1,1,-3.182533839084515,-3.182533839084515
+CD,Sigmoid,stromal,NOTCH3hi TNClo pericyte,7,1,-2.0509214700921183,-2.2452651051062436
+CD,Sigmoid,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,16,1,-0.8618740526217312,-0.7234803226965756
+CD,Sigmoid,stromal,SOX6pos POSTNpos fibroblast,80,1,-0.4747671512144894,0.08955373492061192
+CD,Sigmoid,stromal,THY1pos FAPpos PDPNpos fibroblast,3,1,-3.668098229902793,-3.989326575137982
+CD,Sigmoid,stromal,Venous endothelium,67,1,-2.6829004058706407,-3.3295122173804135
+CD,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,497,12,-4.425575990731723,-4.902384422349186
+CD,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,1647,14,-2.9483651887621973,-2.7713750019504744
+CD,Terminal_Ileum,stromal,Arterial endothelium,3387,14,-4.235517184929382,-4.719007401629579
+CD,Terminal_Ileum,stromal,C3hi CCL19pos fibroblast,53,12,-3.585505154686409,-3.3771623660766004
+CD,Terminal_Ileum,stromal,C3hi RSPO3pos fibroblast,485,12,-2.7267075064770556,-2.601724765824528
+CD,Terminal_Ileum,stromal,CD74hi HLADRB1hi arterial pericyte,611,14,-3.5890211736954925,-3.5933422137938855
+CD,Terminal_Ileum,stromal,CD74hi HLADRB1hi venous pericyte,35,10,-4.348739173775963,-4.916552968593974
+CD,Terminal_Ileum,stromal,Cycling stroma,86,13,-5.046851801986572,-5.508291870648477
+CD,Terminal_Ileum,stromal,Glia,975,14,-2.895890544886342,-2.823835514115544
+CD,Terminal_Ileum,stromal,Lymphatic endothelium,301,11,-5.901381321471422,-6.0934595542873335
+CD,Terminal_Ileum,stromal,Myofibroblast,154,13,-4.5453461038839444,-5.024611517737205
+CD,Terminal_Ileum,stromal,NOTCH3hi MYH11pos pericyte,309,12,-4.353791197236703,-4.687883637489174
+CD,Terminal_Ileum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,215,14,-5.255940361855742,-5.5198229839049695
+CD,Terminal_Ileum,stromal,NOTCH3hi TNCint CCL19pos pericyte,147,14,-4.590184478052757,-5.088240795777551
+CD,Terminal_Ileum,stromal,NOTCH3hi TNClo pericyte,526,14,-4.7932080007146425,-5.255764021050674
+CD,Terminal_Ileum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,16,4,-4.746128629477201,-4.735740050895862
+CD,Terminal_Ileum,stromal,SOX6pos POSTNpos fibroblast,228,13,-4.437329166096504,-4.7525279700989325
+CD,Terminal_Ileum,stromal,THY1pos FAPpos PDPNpos fibroblast,96,8,-5.7905653553795,-6.106736681999061
+CD,Terminal_Ileum,stromal,Venous endothelium,1925,14,-4.689629597195506,-5.0533057982189575
+Healthy,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,292,3,-4.54871090334963,-4.672809059775259
+Healthy,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,289,3,-2.8297762199464116,-2.4870478074002484
+Healthy,Ascending_Colon,stromal,Arterial endothelium,302,3,-4.6846540270795085,-5.043522613468771
+Healthy,Ascending_Colon,stromal,C3hi CCL19pos fibroblast,8,3,-4.2760427857009615,-3.7099614314466764
+Healthy,Ascending_Colon,stromal,C3hi RSPO3pos fibroblast,35,3,-4.055394529127321,-3.8699690653447174
+Healthy,Ascending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,143,3,-4.2659460267319025,-4.345315591518901
+Healthy,Ascending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,8,3,-5.501368852428935,-6.276696718622036
+Healthy,Ascending_Colon,stromal,Cycling stroma,4,2,-2.3518993114665103,-2.594648058569815
+Healthy,Ascending_Colon,stromal,Glia,580,3,-3.998793397773925,-3.868200933625901
+Healthy,Ascending_Colon,stromal,Lymphatic endothelium,1,1,-7.214044470013368,-7.214044470013368
+Healthy,Ascending_Colon,stromal,Myofibroblast,28,3,-4.897355734219052,-5.001322205222037
+Healthy,Ascending_Colon,stromal,NOTCH3hi MYH11pos pericyte,18,3,-6.284803317867023,-6.318835533548183
+Healthy,Ascending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,4,2,-5.979193286720825,-6.631117122593527
+Healthy,Ascending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,16,3,-5.62374242817993,-6.214988029886074
+Healthy,Ascending_Colon,stromal,NOTCH3hi TNClo pericyte,109,3,-6.028417717240328,-6.615088121120952
+Healthy,Ascending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,139,3,-4.083814667043576,-3.9371554209355377
+Healthy,Ascending_Colon,stromal,SOX6pos POSTNpos fibroblast,279,3,-4.068923114013275,-3.991415158932231
+Healthy,Ascending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,3,1,-2.937286671027364,-2.866030351345561
+Healthy,Ascending_Colon,stromal,Venous endothelium,84,3,-5.30781960296337,-5.662158167054856
+Healthy,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,303,3,-3.346771600293057,-3.014404947913077
+Healthy,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,530,3,-2.240037991004993,-2.0082446886662506
+Healthy,Descending_Colon,stromal,Arterial endothelium,287,3,-4.276320957924717,-4.293947595776308
+Healthy,Descending_Colon,stromal,C3hi CCL19pos fibroblast,19,3,-4.131038756707144,-3.7112718979764203
+Healthy,Descending_Colon,stromal,C3hi RSPO3pos fibroblast,65,3,-2.503424483924903,-2.216898615515616
+Healthy,Descending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,129,3,-4.301625828988537,-4.683840925848868
+Healthy,Descending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,4,2,-2.934148348260708,-2.4700734981783103
+Healthy,Descending_Colon,stromal,Cycling stroma,3,1,-1.5119730784062408,-1.1421973063115143
+Healthy,Descending_Colon,stromal,Glia,390,3,-3.910406549213144,-3.9453887101914527
+Healthy,Descending_Colon,stromal,Lymphatic endothelium,1,1,-0.6636921326565961,-0.6636921326565961
+Healthy,Descending_Colon,stromal,Myofibroblast,64,3,-4.029233739448854,-3.6190673662785553
+Healthy,Descending_Colon,stromal,NOTCH3hi MYH11pos pericyte,14,3,-4.4021420933550806,-5.238317186987784
+Healthy,Descending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,6,2,-5.4926656174670905,-6.648222143805411
+Healthy,Descending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,18,2,-5.733386504311725,-6.3037882217653465
+Healthy,Descending_Colon,stromal,NOTCH3hi TNClo pericyte,58,3,-5.326663352598158,-6.055278713858511
+Healthy,Descending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,123,3,-4.247221575273395,-4.408194441021669
+Healthy,Descending_Colon,stromal,SOX6pos POSTNpos fibroblast,228,3,-3.9433225400012324,-3.984811699083054
+Healthy,Descending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,4,2,-2.8341738437846256,-3.0958582712773346
+Healthy,Descending_Colon,stromal,Venous endothelium,108,3,-5.27392302468289,-5.381403839280808
+Healthy,Rectum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,562,3,-2.7740597014052324,-2.2567664544034223
+Healthy,Rectum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,1225,3,-1.9202843085298371,-1.6383494321715713
+Healthy,Rectum,stromal,Arterial endothelium,249,3,-3.9082460493727655,-3.7104090635192275
+Healthy,Rectum,stromal,C3hi CCL19pos fibroblast,35,3,-3.324969429954653,-2.8313664380919814
+Healthy,Rectum,stromal,C3hi RSPO3pos fibroblast,441,3,-1.7242616521164802,-1.4423357798222565
+Healthy,Rectum,stromal,CD74hi HLADRB1hi arterial pericyte,84,3,-3.3824537714087533,-3.0509616295743207
+Healthy,Rectum,stromal,CD74hi HLADRB1hi venous pericyte,2,2,-3.117257850590353,-3.117257850590353
+Healthy,Rectum,stromal,Cycling stroma,12,3,-3.8402850430222757,-3.2941339187055876
+Healthy,Rectum,stromal,Glia,120,3,-3.704674501623073,-3.25528875558635
+Healthy,Rectum,stromal,Lymphatic endothelium,4,2,-4.683504181923565,-4.9402730636030485
+Healthy,Rectum,stromal,Myofibroblast,102,3,-3.1428034605046773,-2.416326898754823
+Healthy,Rectum,stromal,NOTCH3hi MYH11pos pericyte,21,3,-4.22779313543181,-3.813355344952333
+Healthy,Rectum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,4,2,-3.005832391800579,-2.297777074993837
+Healthy,Rectum,stromal,NOTCH3hi TNCint CCL19pos pericyte,13,3,-4.858211696618394,-4.811471159613516
+Healthy,Rectum,stromal,NOTCH3hi TNClo pericyte,35,3,-4.831728429263872,-5.2083572332274795
+Healthy,Rectum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,75,3,-2.9045394856572577,-2.22559898630419
+Healthy,Rectum,stromal,SOX6pos POSTNpos fibroblast,298,3,-2.8640164978863862,-2.2013017293717505
+Healthy,Rectum,stromal,THY1pos FAPpos PDPNpos fibroblast,13,3,-2.5748371700054795,-2.645585672085307
+Healthy,Rectum,stromal,Venous endothelium,120,3,-4.60810094057002,-4.769959724832363
+Healthy,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,50,3,-5.666412320489452,-6.199582832279806
+Healthy,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,130,3,-3.790991275815936,-3.757718341770773
+Healthy,Terminal_Ileum,stromal,Arterial endothelium,197,3,-5.364331034935022,-5.718641180218446
+Healthy,Terminal_Ileum,stromal,C3hi RSPO3pos fibroblast,29,2,-3.6201610368373083,-3.4913567487609267
+Healthy,Terminal_Ileum,stromal,CD74hi HLADRB1hi arterial pericyte,43,3,-5.247425365082776,-5.439050096691835
+Healthy,Terminal_Ileum,stromal,CD74hi HLADRB1hi venous pericyte,1,1,-6.213114160717714,-6.213114160717714
+Healthy,Terminal_Ileum,stromal,Cycling stroma,9,3,-5.817015955515573,-6.86492408913853
+Healthy,Terminal_Ileum,stromal,Glia,79,3,-4.999655118155842,-5.5697277967345595
+Healthy,Terminal_Ileum,stromal,Lymphatic endothelium,28,3,-6.920563793039466,-7.066693920315492
+Healthy,Terminal_Ileum,stromal,Myofibroblast,16,3,-5.673765711128166,-6.44609500688613
+Healthy,Terminal_Ileum,stromal,NOTCH3hi MYH11pos pericyte,10,3,-6.030862991355528,-5.9628750440384986
+Healthy,Terminal_Ileum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,2,2,-6.5136459240205955,-6.5136459240205955
+Healthy,Terminal_Ileum,stromal,NOTCH3hi TNCint CCL19pos pericyte,2,2,-3.8081844219454,-3.8081844219454
+Healthy,Terminal_Ileum,stromal,NOTCH3hi TNClo pericyte,28,3,-6.10554164126681,-6.670010959794724
+Healthy,Terminal_Ileum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,1,1,-7.1394790593993545,-7.1394790593993545
+Healthy,Terminal_Ileum,stromal,SOX6pos POSTNpos fibroblast,16,2,-5.266334118518464,-5.554777877750998
+Healthy,Terminal_Ileum,stromal,Venous endothelium,76,3,-5.417077358046196,-5.945746935296841
+UC,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,666,7,-2.4531670781150376,-2.1378479385856117
+UC,Ascending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,1120,7,-1.3301001959605472,-1.0148820682303539
+UC,Ascending_Colon,stromal,Arterial endothelium,1297,7,-3.454602152536657,-3.901430487382818
+UC,Ascending_Colon,stromal,C3hi CCL19pos fibroblast,42,7,-3.596351493757465,-3.6273710901134537
+UC,Ascending_Colon,stromal,C3hi RSPO3pos fibroblast,311,7,-2.2568782618215653,-2.026916384447027
+UC,Ascending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,503,7,-3.13729826309435,-3.19473318104777
+UC,Ascending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,22,6,-3.7035035795383418,-4.664292489658054
+UC,Ascending_Colon,stromal,Cycling stroma,37,7,-3.7678378534180252,-3.593713487843745
+UC,Ascending_Colon,stromal,Glia,561,7,-2.511089061137053,-2.3508191074236997
+UC,Ascending_Colon,stromal,Lymphatic endothelium,10,2,-3.5165667194055685,-4.058644152491584
+UC,Ascending_Colon,stromal,Myofibroblast,143,7,-3.598391575989593,-4.075445532548834
+UC,Ascending_Colon,stromal,NOTCH3hi MYH11pos pericyte,200,7,-4.605380206183486,-4.875442420612034
+UC,Ascending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,47,6,-4.951786557572643,-5.258592962968756
+UC,Ascending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,75,7,-4.181262661299988,-4.713673319081538
+UC,Ascending_Colon,stromal,NOTCH3hi TNClo pericyte,400,7,-4.14766257979744,-4.847548321734236
+UC,Ascending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,202,7,-2.958005895655617,-3.1592949190242754
+UC,Ascending_Colon,stromal,SOX6pos POSTNpos fibroblast,734,7,-3.0384268911335925,-3.334415872330184
+UC,Ascending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,44,5,-3.736022226702285,-4.535664712558445
+UC,Ascending_Colon,stromal,Venous endothelium,343,7,-4.369647502248111,-4.716080069291998
+UC,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,1482,19,-2.5532325414187715,-2.33499032350747
+UC,Descending_Colon,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,3538,20,-1.3925295388410222,-0.9384071705411916
+UC,Descending_Colon,stromal,Arterial endothelium,7373,21,-4.270594157078746,-4.881357014540784
+UC,Descending_Colon,stromal,C3hi CCL19pos fibroblast,153,17,-3.5506721972749222,-3.8161719445029423
+UC,Descending_Colon,stromal,C3hi RSPO3pos fibroblast,925,18,-2.22921551236357,-1.9158488861424292
+UC,Descending_Colon,stromal,CD74hi HLADRB1hi arterial pericyte,1974,21,-3.545931503943388,-3.925929297251611
+UC,Descending_Colon,stromal,CD74hi HLADRB1hi venous pericyte,104,17,-4.351372815325934,-4.706455957921441
+UC,Descending_Colon,stromal,Cycling stroma,329,19,-4.148192283998707,-4.709059869418796
+UC,Descending_Colon,stromal,Glia,2665,20,-2.4975167401044263,-2.3276535621983374
+UC,Descending_Colon,stromal,Lymphatic endothelium,30,9,-4.334764359872824,-5.21103939548332
+UC,Descending_Colon,stromal,Myofibroblast,508,17,-3.643095897128768,-4.0193902541839
+UC,Descending_Colon,stromal,NOTCH3hi MYH11pos pericyte,623,19,-4.2515815947466455,-4.656849315639601
+UC,Descending_Colon,stromal,NOTCH3hi TNChi LOXL2pos pericyte,474,20,-4.978282483119996,-5.305425488905915
+UC,Descending_Colon,stromal,NOTCH3hi TNCint CCL19pos pericyte,374,20,-4.713027446791192,-5.1482975503799535
+UC,Descending_Colon,stromal,NOTCH3hi TNClo pericyte,1624,21,-4.529447480647923,-5.013306462105843
+UC,Descending_Colon,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,854,17,-3.0266788757795204,-3.1143172237134253
+UC,Descending_Colon,stromal,SOX6pos POSTNpos fibroblast,2091,19,-3.0339827571087423,-3.2683710365258314
+UC,Descending_Colon,stromal,THY1pos FAPpos PDPNpos fibroblast,241,18,-4.934516064968037,-5.417957987050288
+UC,Descending_Colon,stromal,Venous endothelium,2752,21,-4.655923076717771,-5.0910381366878195
+UC,Rectum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,1870,18,-3.1608359159998907,-3.643666566335839
+UC,Rectum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,3708,20,-1.9189295772149555,-1.5213348462529135
+UC,Rectum,stromal,Arterial endothelium,11086,21,-4.327335709039904,-4.929668842597373
+UC,Rectum,stromal,C3hi CCL19pos fibroblast,561,20,-3.258658939934018,-3.588204682234876
+UC,Rectum,stromal,C3hi RSPO3pos fibroblast,2069,19,-2.046397643460906,-1.7038814178807105
+UC,Rectum,stromal,CD74hi HLADRB1hi arterial pericyte,2953,21,-3.502486470853692,-3.9225930480919935
+UC,Rectum,stromal,CD74hi HLADRB1hi venous pericyte,175,20,-4.206833242277345,-4.484277823306927
+UC,Rectum,stromal,Cycling stroma,608,21,-4.5093319585871825,-4.964104428695676
+UC,Rectum,stromal,Glia,2084,21,-2.1904220355294988,-1.9219089930403639
+UC,Rectum,stromal,Lymphatic endothelium,38,13,-4.184512088515202,-5.010828116275677
+UC,Rectum,stromal,Myofibroblast,778,19,-3.533582308837172,-4.090250665783902
+UC,Rectum,stromal,NOTCH3hi MYH11pos pericyte,1382,20,-4.158840106921081,-4.581610639443875
+UC,Rectum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,735,21,-4.61433984145823,-5.037033554445184
+UC,Rectum,stromal,NOTCH3hi TNCint CCL19pos pericyte,571,20,-4.288664100406562,-4.7171437928570565
+UC,Rectum,stromal,NOTCH3hi TNClo pericyte,2342,21,-4.136865945901676,-4.694549520248885
+UC,Rectum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,690,18,-3.5780481082927516,-4.0543538916543795
+UC,Rectum,stromal,SOX6pos POSTNpos fibroblast,2138,18,-3.279847016112151,-3.790714612952325
+UC,Rectum,stromal,THY1pos FAPpos PDPNpos fibroblast,594,20,-4.305594784311622,-4.647438139363269
+UC,Rectum,stromal,Venous endothelium,4476,21,-4.474202554204594,-4.901735937249286
+UC,Sigmoid,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,1989,12,-2.7176029773224073,-2.9508009937781186
+UC,Sigmoid,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,3894,13,-1.8561569153058852,-1.4429135288104185
+UC,Sigmoid,stromal,Arterial endothelium,6260,13,-4.123328035908962,-4.788277535088077
+UC,Sigmoid,stromal,C3hi CCL19pos fibroblast,224,11,-3.426747659740786,-4.176932826446531
+UC,Sigmoid,stromal,C3hi RSPO3pos fibroblast,1285,12,-1.970913852928798,-1.646049797896497
+UC,Sigmoid,stromal,CD74hi HLADRB1hi arterial pericyte,1925,13,-3.789096742097231,-4.266194340120233
+UC,Sigmoid,stromal,CD74hi HLADRB1hi venous pericyte,112,13,-3.988613137863108,-4.60246611024047
+UC,Sigmoid,stromal,Cycling stroma,337,12,-4.043498860184303,-4.595382682316945
+UC,Sigmoid,stromal,Glia,1959,13,-2.721112173204529,-2.792745889706822
+UC,Sigmoid,stromal,Lymphatic endothelium,43,9,-4.273594291069349,-4.908903696872601
+UC,Sigmoid,stromal,Myofibroblast,734,13,-3.5570319048358523,-4.035061404392747
+UC,Sigmoid,stromal,NOTCH3hi MYH11pos pericyte,567,13,-4.171928314481966,-4.518082169228508
+UC,Sigmoid,stromal,NOTCH3hi TNChi LOXL2pos pericyte,305,12,-4.5480896537076045,-4.768534569903505
+UC,Sigmoid,stromal,NOTCH3hi TNCint CCL19pos pericyte,221,13,-4.444138493541796,-4.834816447728322
+UC,Sigmoid,stromal,NOTCH3hi TNClo pericyte,1005,13,-4.240270646698826,-4.769171972025758
+UC,Sigmoid,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,947,12,-3.5565752649356037,-3.989770510532269
+UC,Sigmoid,stromal,SOX6pos POSTNpos fibroblast,2501,12,-3.2489791927113862,-3.747589845408326
+UC,Sigmoid,stromal,THY1pos FAPpos PDPNpos fibroblast,401,13,-4.232166960966476,-4.568171016209767
+UC,Sigmoid,stromal,Venous endothelium,2119,13,-4.532472712559476,-4.9025550162133715
+UC,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOShi fibroblast,46,1,-4.141008840530752,-3.9886617319385937
+UC,Terminal_Ileum,stromal,ABCA8pos WNT2Bpos FOSlo fibroblast,295,3,-2.7382599219399566,-2.6085617201130322
+UC,Terminal_Ileum,stromal,Arterial endothelium,443,3,-3.0261276964366477,-3.0222763243704573
+UC,Terminal_Ileum,stromal,C3hi CCL19pos fibroblast,9,2,-4.710665071559979,-5.377231802205317
+UC,Terminal_Ileum,stromal,C3hi RSPO3pos fibroblast,124,3,-1.797319622085397,-1.8095950308829085
+UC,Terminal_Ileum,stromal,CD74hi HLADRB1hi arterial pericyte,103,3,-2.5679740164488547,-2.3787090437214307
+UC,Terminal_Ileum,stromal,CD74hi HLADRB1hi venous pericyte,3,2,-3.1092139395273724,-2.6696769850056103
+UC,Terminal_Ileum,stromal,Cycling stroma,11,2,-3.0215850974229763,-2.6781522886555127
+UC,Terminal_Ileum,stromal,Glia,300,3,-1.9650609805434829,-1.3227784292499951
+UC,Terminal_Ileum,stromal,Lymphatic endothelium,17,1,-4.914639901660309,-5.864465440968745
+UC,Terminal_Ileum,stromal,Myofibroblast,13,2,-3.7886112796143623,-4.270124639729731
+UC,Terminal_Ileum,stromal,NOTCH3hi MYH11pos pericyte,17,3,-4.4311175349228344,-4.876340312102391
+UC,Terminal_Ileum,stromal,NOTCH3hi TNChi LOXL2pos pericyte,4,2,-4.751988761791819,-4.789920632043991
+UC,Terminal_Ileum,stromal,NOTCH3hi TNCint CCL19pos pericyte,32,3,-4.206974948440412,-4.674392861464574
+UC,Terminal_Ileum,stromal,NOTCH3hi TNClo pericyte,78,3,-3.550495625252686,-3.916007582346115
+UC,Terminal_Ileum,stromal,SOX6pos POSTNpos NRG1hi NPYpos fibroblast,3,1,-5.05421976810701,-5.241280283192866
+UC,Terminal_Ileum,stromal,SOX6pos POSTNpos fibroblast,43,1,-4.325376448783374,-4.43345233366894
+UC,Terminal_Ileum,stromal,THY1pos FAPpos PDPNpos fibroblast,2,1,-5.666867937306636,-5.666867937306636
+UC,Terminal_Ileum,stromal,Venous endothelium,144,3,-3.6697956315235793,-3.7433227721243636

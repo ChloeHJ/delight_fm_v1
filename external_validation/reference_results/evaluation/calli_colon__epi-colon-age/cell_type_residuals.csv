@@ -1,0 +1,166 @@
+disease,location,lineage,cell_type,n_cells,n_donors,mean_residual_log2_pcw,median_residual_log2_pcw
+CD,Ascending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,969,13,-0.8317309130911923,-0.560555671218582
+CD,Ascending_Colon,epithelium_colon,Non ileal CT colonocyte,6333,13,-1.1293137366463928,-0.9255117465697644
+CD,Ascending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,190,13,-2.8738252858216864,-2.531019990910341
+CD,Ascending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,169,13,-1.651699035680197,-1.017576437765566
+CD,Ascending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,99,12,-1.3945897103207126,-0.7601110752167379
+CD,Ascending_Colon,epithelium_colon,Non ileal LGR5pos stem,3141,13,-1.1266246552521144,-0.8944456394257223
+CD,Ascending_Colon,epithelium_colon,Non ileal M like,134,13,-0.941235108600936,-0.7320340725023069
+CD,Ascending_Colon,epithelium_colon,Non ileal TA,7368,13,-0.8662872733427471,-0.5485198913140623
+CD,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,1572,13,-1.0054620180206646,-0.6665804520962064
+CD,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,483,13,-1.3565607761619032,-1.1862700205458143
+CD,Ascending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,3906,13,-0.6931391818655379,-0.3143789515530546
+CD,Ascending_Colon,epithelium_colon,Non ileal goblet,1124,13,-0.6307708662292868,-0.3410260891207155
+CD,Ascending_Colon,epithelium_colon,Non ileal paneth,110,11,-2.2978121039878503,-2.2299940008428987
+CD,Ascending_Colon,epithelium_colon,Non ileal tuft,509,13,-1.139507417122645,-0.8338167484345114
+CD,Ascending_Colon,epithelium_colon,Non ileal undiff enterocyte,10039,13,-1.1744533560985269,-0.8793535614493813
+CD,Descending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,1962,13,-0.7374559568433067,-0.5303807640555824
+CD,Descending_Colon,epithelium_colon,Non ileal CT colonocyte,5955,13,-1.0364136598730926,-0.8732522144748884
+CD,Descending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,377,13,-2.2652903489390344,-1.57319679753412
+CD,Descending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,300,13,-1.3418359725973927,-0.7986477464009489
+CD,Descending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,189,13,-0.834731923671548,-0.46228759829830324
+CD,Descending_Colon,epithelium_colon,Non ileal LGR5pos stem,4410,13,-0.9811724760831511,-0.826470698468678
+CD,Descending_Colon,epithelium_colon,Non ileal M like,222,13,-0.8065786615113842,-0.6196777159435669
+CD,Descending_Colon,epithelium_colon,Non ileal TA,11024,13,-0.42327114608524335,-0.24766277582490037
+CD,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,2055,13,-0.7232215171301872,-0.5816061716688612
+CD,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,695,13,-0.9572471857333616,-0.817957310839784
+CD,Descending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,5126,13,-0.477096560933161,-0.22138008033513312
+CD,Descending_Colon,epithelium_colon,Non ileal goblet,2157,13,-0.6302554465892978,-0.36200683657955324
+CD,Descending_Colon,epithelium_colon,Non ileal paneth,166,12,-1.891774804448739,-1.533980065034143
+CD,Descending_Colon,epithelium_colon,Non ileal tuft,719,13,-1.1924322555524285,-0.9060861092083172
+CD,Descending_Colon,epithelium_colon,Non ileal undiff enterocyte,11154,13,-0.9661205567146347,-0.7167019027340231
+CD,Rectum,epithelium_colon,Non ileal BEST4 OTOP2,2466,10,-0.26528986852939823,-0.07532813702600372
+CD,Rectum,epithelium_colon,Non ileal CT colonocyte,7413,10,-0.456164245092672,-0.34828963093683285
+CD,Rectum,epithelium_colon,Non ileal EEC DDCpos CHGApos,1341,10,-2.5309061707366696,-2.1277762871257977
+CD,Rectum,epithelium_colon,Non ileal EEC GCGpos PYYpos,763,10,-1.471923839983411,-0.6726181324066793
+CD,Rectum,epithelium_colon,Non ileal EEC NEUROG3pos,385,10,-1.24623831706626,-0.5920213748656629
+CD,Rectum,epithelium_colon,Non ileal LGR5pos stem,5836,10,-0.6630436961601177,-0.4506411961767096
+CD,Rectum,epithelium_colon,Non ileal M like,517,10,-0.390060906171789,-0.2877656441204266
+CD,Rectum,epithelium_colon,Non ileal TA,12051,10,-0.08841374214322525,0.02847632868658323
+CD,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos,2379,10,-0.426079615929783,-0.36291619704174316
+CD,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,708,10,-0.5383863620411877,-0.4751538042550587
+CD,Rectum,epithelium_colon,Non ileal enterocyte PLCG2hi,5339,10,-0.20096850870008914,0.041825673244586525
+CD,Rectum,epithelium_colon,Non ileal goblet,2619,10,-0.3836738388853728,-0.08731291847845668
+CD,Rectum,epithelium_colon,Non ileal paneth,161,10,-1.034312432378874,-0.6663715498249463
+CD,Rectum,epithelium_colon,Non ileal tuft,316,10,-1.0245357779125872,-0.7040163498394207
+CD,Rectum,epithelium_colon,Non ileal undiff enterocyte,12127,10,-0.3589751485019097,-0.22282622414251918
+CD,Sigmoid,epithelium_colon,Non ileal BEST4 OTOP2,325,1,0.5852402395780638,0.9364465686303287
+CD,Sigmoid,epithelium_colon,Non ileal CT colonocyte,901,1,0.7039381019076307,0.9009813281518131
+CD,Sigmoid,epithelium_colon,Non ileal EEC DDCpos CHGApos,104,1,-2.736956043395592,-3.6722880390662045
+CD,Sigmoid,epithelium_colon,Non ileal EEC GCGpos PYYpos,110,1,-0.6734960886669791,0.11510123934566074
+CD,Sigmoid,epithelium_colon,Non ileal EEC NEUROG3pos,51,1,0.054509167662861645,0.7240985843163639
+CD,Sigmoid,epithelium_colon,Non ileal LGR5pos stem,574,1,0.3682665624901282,0.7980097743493229
+CD,Sigmoid,epithelium_colon,Non ileal M like,54,1,0.5445500205357559,0.9109114619713932
+CD,Sigmoid,epithelium_colon,Non ileal TA,1835,1,0.8342114304414131,1.0450729342919498
+CD,Sigmoid,epithelium_colon,Non ileal enterocyte DUOXA2pos,248,1,0.9136217678467407,1.0163673373681217
+CD,Sigmoid,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,53,1,0.6690475094786252,0.9233163806420475
+CD,Sigmoid,epithelium_colon,Non ileal enterocyte PLCG2hi,623,1,0.617006914073393,1.0210613223534732
+CD,Sigmoid,epithelium_colon,Non ileal goblet,202,1,0.4805620222937676,0.9457358333092838
+CD,Sigmoid,epithelium_colon,Non ileal paneth,5,1,0.7929807635766177,0.7703899356347232
+CD,Sigmoid,epithelium_colon,Non ileal tuft,29,1,0.054680660421942064,0.7798351260644107
+CD,Sigmoid,epithelium_colon,Non ileal undiff enterocyte,1131,1,0.9229627205138865,1.016063115261188
+Healthy,Ascending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,90,3,-2.0813818086732323,-1.81843308298666
+Healthy,Ascending_Colon,epithelium_colon,Non ileal CT colonocyte,504,3,-2.0791217199170786,-1.853436845959413
+Healthy,Ascending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,16,3,-2.8022045085641203,-1.821654951265061
+Healthy,Ascending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,10,3,-3.1883437848443137,-2.6383106879621794
+Healthy,Ascending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,9,3,-2.1019945128840374,-1.910058672583487
+Healthy,Ascending_Colon,epithelium_colon,Non ileal LGR5pos stem,347,3,-2.336827611162868,-2.238122839153993
+Healthy,Ascending_Colon,epithelium_colon,Non ileal M like,27,3,-1.8973175434536456,-1.7465647642028213
+Healthy,Ascending_Colon,epithelium_colon,Non ileal TA,713,3,-2.2776991672533997,-2.0466371933865766
+Healthy,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,160,3,-2.351890735825227,-2.1526440565001845
+Healthy,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,48,3,-2.578542364046341,-2.4877579383283903
+Healthy,Ascending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,452,3,-1.685330035080872,-1.3007643589266014
+Healthy,Ascending_Colon,epithelium_colon,Non ileal goblet,66,3,-1.5604876182360372,-1.4759381183870506
+Healthy,Ascending_Colon,epithelium_colon,Non ileal paneth,3,2,-1.882578363749306,-1.6068045450810455
+Healthy,Ascending_Colon,epithelium_colon,Non ileal tuft,34,3,-2.4775436705195832,-1.8300898246198942
+Healthy,Ascending_Colon,epithelium_colon,Non ileal undiff enterocyte,916,3,-2.5198899342903602,-2.2599972669494033
+Healthy,Descending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,451,3,-1.7792434848797867,-1.5925520841491103
+Healthy,Descending_Colon,epithelium_colon,Non ileal CT colonocyte,881,3,-1.7692093329452145,-1.5915612165343642
+Healthy,Descending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,44,3,-3.1030007390225167,-2.121043460789328
+Healthy,Descending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,39,3,-3.0149606065416696,-2.328987020672548
+Healthy,Descending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,18,3,-1.6262532280928985,-1.4829117414261939
+Healthy,Descending_Colon,epithelium_colon,Non ileal LGR5pos stem,487,3,-1.9314094823819994,-1.781084711707022
+Healthy,Descending_Colon,epithelium_colon,Non ileal M like,13,3,-1.6547422949996264,-1.708684820355165
+Healthy,Descending_Colon,epithelium_colon,Non ileal TA,1201,3,-1.4883593562138022,-1.3238095228087783
+Healthy,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,295,3,-1.7884709044178395,-1.6461810056578994
+Healthy,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,67,3,-2.01941769311783,-1.8702198426175336
+Healthy,Descending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,580,3,-1.554762181447476,-1.2815314690518598
+Healthy,Descending_Colon,epithelium_colon,Non ileal goblet,178,3,-1.5086038671641369,-1.3281268064391494
+Healthy,Descending_Colon,epithelium_colon,Non ileal paneth,8,3,-2.005630489941786,-1.2750894185807349
+Healthy,Descending_Colon,epithelium_colon,Non ileal tuft,118,3,-2.54845641857321,-2.137900150705166
+Healthy,Descending_Colon,epithelium_colon,Non ileal undiff enterocyte,1332,3,-2.005148333535424,-1.8036825827986052
+Healthy,Rectum,epithelium_colon,Non ileal BEST4 OTOP2,577,3,-1.7466385678900793,-1.4655932371032119
+Healthy,Rectum,epithelium_colon,Non ileal CT colonocyte,1282,3,-1.7948938216088943,-1.6590784971129775
+Healthy,Rectum,epithelium_colon,Non ileal EEC DDCpos CHGApos,264,3,-4.098280441393022,-4.263707573569205
+Healthy,Rectum,epithelium_colon,Non ileal EEC GCGpos PYYpos,108,3,-2.3640653631917665,-1.555727616970561
+Healthy,Rectum,epithelium_colon,Non ileal EEC NEUROG3pos,53,3,-2.8181394908638198,-1.9745510999572158
+Healthy,Rectum,epithelium_colon,Non ileal LGR5pos stem,1043,3,-1.931198227256487,-1.810690778912294
+Healthy,Rectum,epithelium_colon,Non ileal M like,44,3,-1.776581631840991,-1.725303428593283
+Healthy,Rectum,epithelium_colon,Non ileal TA,1305,3,-1.4388758188339716,-1.3030203763854384
+Healthy,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos,445,3,-1.9062865743414603,-1.7328413907897353
+Healthy,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,119,3,-2.1693972538788513,-2.0538889328885297
+Healthy,Rectum,epithelium_colon,Non ileal enterocyte PLCG2hi,818,3,-1.6368755704154847,-1.391877073467958
+Healthy,Rectum,epithelium_colon,Non ileal goblet,385,3,-1.6418899040747947,-1.3667105619323134
+Healthy,Rectum,epithelium_colon,Non ileal paneth,11,3,-2.5251360141133508,-2.174627955115225
+Healthy,Rectum,epithelium_colon,Non ileal tuft,40,3,-2.3623252601426756,-1.8482114431168677
+Healthy,Rectum,epithelium_colon,Non ileal undiff enterocyte,2089,3,-1.7673504515093186,-1.6036147062194228
+UC,Ascending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,448,7,-0.9238725941088701,-0.6687498212179497
+UC,Ascending_Colon,epithelium_colon,Non ileal CT colonocyte,2174,7,-0.83903980347051,-0.6646396864814896
+UC,Ascending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,72,7,-2.7664705023046063,-2.510261510746016
+UC,Ascending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,71,7,-1.6995652309946658,-1.1781926428613207
+UC,Ascending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,42,6,-1.5674334867394426,-1.1723320235176224
+UC,Ascending_Colon,epithelium_colon,Non ileal LGR5pos stem,1443,7,-1.2616884790517624,-1.0871037665396468
+UC,Ascending_Colon,epithelium_colon,Non ileal M like,28,5,-0.6246797336787461,-0.5446417082710404
+UC,Ascending_Colon,epithelium_colon,Non ileal TA,3762,7,-0.9887022539154022,-0.7664997328682084
+UC,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,698,7,-1.0200020257572795,-0.8531885420617602
+UC,Ascending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,155,7,-1.1493965454155892,-1.0204625403222582
+UC,Ascending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,1649,7,-0.5649294581890897,-0.1933900467259253
+UC,Ascending_Colon,epithelium_colon,Non ileal goblet,433,7,-0.8320102435992367,-0.5731768881616137
+UC,Ascending_Colon,epithelium_colon,Non ileal paneth,15,6,-1.5641388804702183,-1.3198132788476489
+UC,Ascending_Colon,epithelium_colon,Non ileal tuft,131,7,-0.958232850400638,-0.7861705099877856
+UC,Ascending_Colon,epithelium_colon,Non ileal undiff enterocyte,3637,7,-1.1954211840662237,-0.9521193777856372
+UC,Descending_Colon,epithelium_colon,Non ileal BEST4 OTOP2,2091,20,-0.7447333334559175,-0.5297965771612816
+UC,Descending_Colon,epithelium_colon,Non ileal CT colonocyte,5465,21,-0.7974130148973927,-0.6620616141348616
+UC,Descending_Colon,epithelium_colon,Non ileal EEC DDCpos CHGApos,222,18,-2.3263455506000494,-1.9049011931892332
+UC,Descending_Colon,epithelium_colon,Non ileal EEC GCGpos PYYpos,200,20,-1.1704441643002634,-0.578951712072004
+UC,Descending_Colon,epithelium_colon,Non ileal EEC NEUROG3pos,138,17,-0.725031527411733,-0.4430458816828473
+UC,Descending_Colon,epithelium_colon,Non ileal LGR5pos stem,5348,21,-0.8918894332767705,-0.6558158526937294
+UC,Descending_Colon,epithelium_colon,Non ileal M like,185,18,-0.7702383309751206,-0.6244721378192075
+UC,Descending_Colon,epithelium_colon,Non ileal TA,9168,21,-0.43872041406868556,-0.1907159667605587
+UC,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos,2101,21,-0.8377926839853121,-0.6112912300864384
+UC,Descending_Colon,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,700,21,-1.0155275337858196,-0.8562343720236942
+UC,Descending_Colon,epithelium_colon,Non ileal enterocyte PLCG2hi,3905,21,-0.44546099551716517,-0.07515937126075478
+UC,Descending_Colon,epithelium_colon,Non ileal goblet,2209,19,-0.4210031832449509,-0.17496624486078005
+UC,Descending_Colon,epithelium_colon,Non ileal paneth,207,18,-1.9347890139781225,-1.7176192406455204
+UC,Descending_Colon,epithelium_colon,Non ileal tuft,589,21,-1.0831372361250644,-0.838605131367915
+UC,Descending_Colon,epithelium_colon,Non ileal undiff enterocyte,9883,21,-0.8499669109401288,-0.6234885803562964
+UC,Rectum,epithelium_colon,Non ileal BEST4 OTOP2,1045,19,-0.504234598201963,-0.2082481303149919
+UC,Rectum,epithelium_colon,Non ileal CT colonocyte,6233,20,-0.9743893467240842,-0.7572613144401039
+UC,Rectum,epithelium_colon,Non ileal EEC DDCpos CHGApos,641,20,-2.289169650892785,-1.7623696292742856
+UC,Rectum,epithelium_colon,Non ileal EEC GCGpos PYYpos,407,19,-1.0683547889905318,-0.4643875905275543
+UC,Rectum,epithelium_colon,Non ileal EEC NEUROG3pos,241,18,-0.9708642144931162,-0.4372185889273421
+UC,Rectum,epithelium_colon,Non ileal LGR5pos stem,5735,21,-0.8539027724924474,-0.6209497833732094
+UC,Rectum,epithelium_colon,Non ileal M like,548,19,-0.5529941616522372,-0.45785665273863696
+UC,Rectum,epithelium_colon,Non ileal TA,8002,21,-0.41126576208343335,-0.14841666430105693
+UC,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos,1730,20,-1.3008562601312024,-0.874365716143739
+UC,Rectum,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,750,21,-1.1563573991209093,-0.8895933732771688
+UC,Rectum,epithelium_colon,Non ileal enterocyte PLCG2hi,4693,21,-0.5492587331428778,-0.20974532995517414
+UC,Rectum,epithelium_colon,Non ileal goblet,3280,21,-0.4528354128676198,-0.1952188614646122
+UC,Rectum,epithelium_colon,Non ileal paneth,309,19,-1.668229503410672,-1.4824762726310219
+UC,Rectum,epithelium_colon,Non ileal tuft,422,18,-1.1063077685529805,-0.8244189021472224
+UC,Rectum,epithelium_colon,Non ileal undiff enterocyte,9491,21,-0.7840404420822281,-0.5093411204699763
+UC,Sigmoid,epithelium_colon,Non ileal BEST4 OTOP2,2131,12,-0.7437751096209814,-0.6592528172731598
+UC,Sigmoid,epithelium_colon,Non ileal CT colonocyte,6246,13,-0.8145067506002445,-0.7210800000429352
+UC,Sigmoid,epithelium_colon,Non ileal EEC DDCpos CHGApos,433,12,-2.7004393754868623,-2.5636502853733862
+UC,Sigmoid,epithelium_colon,Non ileal EEC GCGpos PYYpos,352,13,-1.1684196486820293,-0.6254575679930658
+UC,Sigmoid,epithelium_colon,Non ileal EEC NEUROG3pos,188,12,-1.126122935346288,-0.5102285014035068
+UC,Sigmoid,epithelium_colon,Non ileal LGR5pos stem,5204,13,-0.8809210565724265,-0.7134974396791449
+UC,Sigmoid,epithelium_colon,Non ileal M like,249,12,-0.3393224804415425,-0.261415001283563
+UC,Sigmoid,epithelium_colon,Non ileal TA,9977,13,-0.4973578467339572,-0.3799433021508314
+UC,Sigmoid,epithelium_colon,Non ileal enterocyte DUOXA2pos,1902,13,-0.8163000449056677,-0.6854495315514662
+UC,Sigmoid,epithelium_colon,Non ileal enterocyte DUOXA2pos CXCL11pos,551,13,-1.0934609030867122,-0.9496752568483551
+UC,Sigmoid,epithelium_colon,Non ileal enterocyte PLCG2hi,3909,13,-0.5622508279639847,-0.3465273991062361
+UC,Sigmoid,epithelium_colon,Non ileal goblet,2760,13,-0.5642776318067645,-0.3543329215069475
+UC,Sigmoid,epithelium_colon,Non ileal paneth,164,13,-1.9307312744458403,-1.7386963555706796
+UC,Sigmoid,epithelium_colon,Non ileal tuft,440,13,-1.1032454289693485,-0.8601712493859388
+UC,Sigmoid,epithelium_colon,Non ileal undiff enterocyte,9647,13,-0.7022473525802285,-0.5733232880118813
